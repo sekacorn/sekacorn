@@ -34,7 +34,7 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">2</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/ClimateHealthMapper"><b>ClimateHealthMapper</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">AI + geospatial platform for climate-health research collaboration</td>
-      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
+      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🟢 A</td>
     </tr>
     <tr style="background-color:#0f172a;">
       <td style="padding:9px 12px; color:#a5b4c8;">3</td>
@@ -124,7 +124,7 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">17</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/Open-Source-Humanitarian-Infrastructure-Suite"><b>Open-Source-Humanitarian-Infrastructure-Suite</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">Humanitarian software suite for NGOs &amp; researchers</td>
-      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
+      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🟢 A</td>
     </tr>
     <tr style="background-color:#1e293b;">
       <td style="padding:9px 12px; color:#a5b4c8;">18</td>
@@ -172,7 +172,7 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">25</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/Calendar-Calculator-App-Backend"><b>Calendar-Calculator-App-Backend</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">Backend for calendar &amp; calculator application</td>
-      <td style="padding:9px 12px; color:#f59e0b; text-align:center;">🟠 C</td>
+      <td style="padding:9px 12px; color:#f59e0b; text-align:center;">🔵 B</td>
     </tr>
     <tr style="background-color:#1e293b;">
       <td style="padding:9px 12px; color:#a5b4c8;">26</td>
