@@ -58,13 +58,13 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">6</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/Linux-of-Ai"><b>Linux-of-Ai</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">Portable, governed &amp; replaceable AI infrastructure</td>
-      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
+      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🟢 A</td>
     </tr>
     <tr style="background-color:#0f172a;">
       <td style="padding:9px 12px; color:#a5b4c8;">7</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/OpenOntologyLite"><b>OpenOntologyLite</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">Lightweight vendor-neutral semantic layer</td>
-      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
+      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🟢 A</td>
     </tr>
     <tr style="background-color:#1e293b;">
       <td style="padding:9px 12px; color:#a5b4c8;">8</td>
@@ -82,7 +82,7 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">10</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/AIAuditLog"><b>AIAuditLog</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">Tamper-evident privacy-aware AI audit logging</td>
-      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
+      <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🟢 A</td>
     </tr>
     <tr style="background-color:#0f172a;">
       <td style="padding:9px 12px; color:#a5b4c8;">11</td>
@@ -160,7 +160,7 @@ I am a professional software engineer building open-source tools focused on real
       <td style="padding:9px 12px; color:#a5b4c8;">23</td>
       <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/CobolToCpp"><b>CobolToCpp</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">COBOL to C++ modernization tool</td>
-      <td style="padding:9px 12px; color:#f59e0b; text-align:center;">🟠 C</td>
+      <td style="padding:9px 12px; color:#f59e0b; text-align:center;">🟠 D</td>
     </tr>
     <tr style="background-color:#1e293b;">
       <td style="padding:9px 12px; color:#a5b4c8;">24</td>
