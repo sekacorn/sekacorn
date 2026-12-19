@@ -152,7 +152,7 @@ I am a professional software engineer building open-source tools focused on real
     </tr>
     <tr style="background-color:#1e293b;">
       <td style="padding:9px 12px; color:#a5b4c8;">22</td>
-      <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/cobol-to-java-compiler"><b>cobol-to-java-compiler</b></a></td>
+      <td style="padding:9px 12px;"><a href="https://github.com/sekacorn/Corn-Cobol-to-Java-Releases"><b>cobol-to-java-compiler</b></a></td>
       <td style="padding:9px 12px; color:#cbd5e1;">COBOL to Java compiler / transpiler</td>
       <td style="padding:9px 12px; color:#3b82f6; text-align:center;">🔵 B</td>
     </tr>
